@@ -1,0 +1,129 @@
+
+body{
+   background-image: url(./img/galaxy.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   background-attachment: fixed;
+   text-align: center;
+}
+#cartoes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: aliceblue;
+}
+#titulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: 20px;
+    color: aliceblue;
+    .dev{
+        font-size: 55px;
+         background: linear-gradient(90deg, #b63692, #4303e4);
+    /* Faz o degradê aparecer no texto */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    /* Para navegadores que suportam sem prefixo */
+    background-clip: text;
+    color: transparent;
+    
+    }
+}
+.folhas{
+    border: 1px solid lightblue;
+    box-shadow: 0px 0px 10px lightblue;
+    border-radius: 20px;
+    width: 220px;
+    height: 320px;
+     display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* empurra o link pro fundo */
+  height: 300px; /* ou o valor que você estiver usando */
+  padding: 20px;
+    
+}
+
+
+.click a {
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: rgba(0, 0, 255, 0.2);
+  border: 1px solid lightblue;
+  color: lightblue;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.click a:hover {
+  background: lightblue;
+  color:rgb(218, 214, 214);
+}
+img{
+    mix-blend-mode: lighten;
+}
+.img{
+margin-top: 40px;
+margin-bottom: 40px;
+}
+
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+  
+ 
+  text-align: center;
+  color: aliceblue;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.05);
+  border-top: 1px solid rgba(173, 216, 230, 0.3);
+ 
+
+}
+#pg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.sobre {
+  display: block;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 40px;
+}
+
+.card-sobre {
+  width: 250px;
+  padding: 20px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(173, 216, 230, 0.3);
+  color: aliceblue;
+  transition: 0.3s;
+}
+
+.card-sobre:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 0px 15px lightblue;
+}
+
+.card-sobre h3 {
+  margin-bottom: 10px;
+}
+#mais{
+  width: 500px;
+  padding: 180px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(173, 216, 230, 0.3);
+  color: aliceblue;
+  transition: 0.3s;
+}
